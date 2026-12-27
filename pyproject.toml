@@ -1,0 +1,6 @@
+[project]
+name = "mini-harness"
+version = "0.1.0"
+description = "エージェントハーネスを段階的に自作する学習用プロジェクト"
+requires-python = ">=3.10"
+dependencies = ["anthropic"]
